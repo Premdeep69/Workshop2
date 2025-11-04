@@ -1,0 +1,14 @@
+C:\L3C7_workshop\task3\bin\Debug\net9.0\task3.exe
+C:\L3C7_workshop\task3\bin\Debug\net9.0\task3.deps.json
+C:\L3C7_workshop\task3\bin\Debug\net9.0\task3.runtimeconfig.json
+C:\L3C7_workshop\task3\bin\Debug\net9.0\task3.dll
+C:\L3C7_workshop\task3\bin\Debug\net9.0\task3.pdb
+C:\L3C7_workshop\task3\obj\Debug\net9.0\task3.GeneratedMSBuildEditorConfig.editorconfig
+C:\L3C7_workshop\task3\obj\Debug\net9.0\task3.AssemblyInfoInputs.cache
+C:\L3C7_workshop\task3\obj\Debug\net9.0\task3.AssemblyInfo.cs
+C:\L3C7_workshop\task3\obj\Debug\net9.0\task3.csproj.CoreCompileInputs.cache
+C:\L3C7_workshop\task3\obj\Debug\net9.0\task3.dll
+C:\L3C7_workshop\task3\obj\Debug\net9.0\refint\task3.dll
+C:\L3C7_workshop\task3\obj\Debug\net9.0\task3.pdb
+C:\L3C7_workshop\task3\obj\Debug\net9.0\task3.genruntimeconfig.cache
+C:\L3C7_workshop\task3\obj\Debug\net9.0\ref\task3.dll
